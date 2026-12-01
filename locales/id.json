@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "Yuk ikuti garis lagi dari level 1!",
+  "game_tracing_shape_reset_desc": "Yuk gambar bentuk lagi dari awal!",
+  "game_tracing_object_reset_desc": "Yuk mulai menggambar benda lagi dari level 1!",
+
   "drawing_retry_title": "Sekali Lagi!",
   "drawing_retry_subtitle": "Yuk mulai lagi!",
   "drawing_retry_button": "Mulai Lagi",

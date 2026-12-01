@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "从第一关开始重新沿线画画吧！",
+  "game_tracing_shape_reset_desc": "从头开始重新画图形吧！",
+  "game_tracing_object_reset_desc": "从第1关重新开始画物品吧！",
+
   "drawing_retry_title": "再来一次！",
   "drawing_retry_subtitle": "我们重新开始吧！",
   "drawing_retry_button": "重新开始",

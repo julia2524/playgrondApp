@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "Make we trace lines again from level 1!",
+  "game_tracing_shape_reset_desc": "Make we draw shapes again from beginning!",
+  "game_tracing_object_reset_desc": "Make we start drawing objects again from level 1!",
+
   "drawing_retry_title": "One More Time!",
   "drawing_retry_subtitle": "Make we start again?",
   "drawing_retry_button": "Start Again",

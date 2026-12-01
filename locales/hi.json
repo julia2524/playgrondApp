@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "क्या हम पहली सीढ़ी से फिर से रेखाओं का अनुसरण करें?",
+  "game_tracing_shape_reset_desc": "क्या हम शुरुआत से फिर से आकृतियाँ बनाएँ?",
+  "game_tracing_object_reset_desc": "चलो स्तर 1 से फिर से चीज़ें बनाना शुरू करें!",
+
   "drawing_retry_title": "एक बार और!",
   "drawing_retry_subtitle": "फिर से शुरू करें?",
   "drawing_retry_button": "फिर से शुरू करें",

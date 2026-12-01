@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "Mu sake bin layukan daga mataki na farko?",
+  "game_tracing_shape_reset_desc": "Mu sake zana siffofi daga farko?",
+  "game_tracing_object_reset_desc": "Mu sake fara zana abubuwa daga mataki na 1!",
+
   "drawing_retry_title": "Sau ɗaya kuma!",
   "drawing_retry_subtitle": "Mu sake farawa?",
   "drawing_retry_button": "Sake Farawa",

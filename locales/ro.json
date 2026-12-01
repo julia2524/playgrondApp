@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "Hai să urmărim liniile din nou de la nivelul 1!",
+  "game_tracing_shape_reset_desc": "Hai să desenăm formele din nou de la început!",
+  "game_tracing_object_reset_desc": "Hai să începem iar desenarea obiectelor de la nivelul 1!",
+
   "drawing_retry_title": "Încă o dată!",
   "drawing_retry_subtitle": "Să pornim din nou?",
   "drawing_retry_button": "Începe din nou",

@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "Mari ikut garisan semula dari tahap pertama!",
+  "game_tracing_shape_reset_desc": "Mari lukis bentuk semula dari awal!",
+  "game_tracing_object_reset_desc": "Mari mula melukis objek semula dari tahap 1!",
+
   "drawing_retry_title": "Sekali Lagi!",
   "drawing_retry_subtitle": "Mari mula semula!",
   "drawing_retry_button": "Mula Semula",

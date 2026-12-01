@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "पहिल्या टप्प्यापासून पुन्हा रेषा काढूया!",
+  "game_tracing_shape_reset_desc": "सुरुवातीपासून पुन्हा आकार काढूया!",
+  "game_tracing_object_reset_desc": "पहिल्या टप्प्यापासून पुन्हा वस्तू काढूया!",
+
   "drawing_retry_title": "आणखी एकदा!",
   "drawing_retry_subtitle": "पुन्हा सुरू करूया?",
   "drawing_retry_button": "पुन्हा सुरू करा",

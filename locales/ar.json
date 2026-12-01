@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "هل نرسم الخطوط من البداية مرة أخرى؟",
+  "game_tracing_shape_reset_desc": "هل نرسم الأشكال من البداية مرة أخرى؟",
+  "game_tracing_object_reset_desc": "هيا نبدأ رسم الأشياء مرة أخرى من المستوى الأول!",
+
   "drawing_retry_title": "مرة أخرى!",
   "drawing_retry_subtitle": "هل نبدأ من جديد؟",
   "drawing_retry_button": "ابدأ من جديد",

@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "پہلے مرحلے توں دوبارہ لکیراں دے نال نال چلئیے!",
+  "game_tracing_shape_reset_desc": "شروع توں دوبارہ شکلاں بنائیے!",
+  "game_tracing_object_reset_desc": "پہلے مرحلے توں دوبارہ چیزاں بنانا شروع کریے!",
+
   "drawing_retry_title": "اک واری ہور!",
   "drawing_retry_subtitle": "دوبارہ شروع کریے؟",
   "drawing_retry_button": "دوبارہ شروع کرو",

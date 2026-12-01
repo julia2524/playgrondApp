@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "さいしょから もういちど せんをなぞってみよう！",
+  "game_tracing_shape_reset_desc": "はじめから もういちど かたちをかいてみよう！",
+  "game_tracing_object_reset_desc": "レベル1から もういちど ものをかいてみよう！",
+
   "drawing_retry_title": "もういちど！",
   "drawing_retry_subtitle": "もういちど はじめよう！",
   "drawing_retry_button": "もういちど はじめる",

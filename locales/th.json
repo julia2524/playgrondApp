@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "มาลากเส้นตามอีกครั้งตั้งแต่ด่านแรกกันเถอะ!",
+  "game_tracing_shape_reset_desc": "มาวาดรูปทรงใหม่ตั้งแต่ต้นกันเถอะ!",
+  "game_tracing_object_reset_desc": "มาเริ่มวาดสิ่งของใหม่อีกครั้งตั้งแต่ด่าน 1 กันเถอะ!",
+
   "drawing_retry_title": "อีกครั้ง!",
   "drawing_retry_subtitle": "มาเริ่มใหม่กันไหม?",
   "drawing_retry_button": "เริ่มใหม่",

@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "Seguiamo di nuovo le linee dal livello 1!",
+  "game_tracing_shape_reset_desc": "Ridisegniamo le forme dall'inizio!",
+  "game_tracing_object_reset_desc": "Ricominciamo a disegnare gli oggetti dal livello 1!",
+
   "drawing_retry_title": "Ancora una volta!",
   "drawing_retry_subtitle": "Ricominciamo?",
   "drawing_retry_button": "Ricomincia",

@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "চলো প্রথম ধাপ থেকে আবার রেখা আঁকি!",
+  "game_tracing_shape_reset_desc": "চলো শুরু থেকে আবার আকার আঁকি!",
+  "game_tracing_object_reset_desc": "চলো ১ম ধাপ থেকে আবার জিনিস আঁকা শুরু করি!",
+
   "drawing_retry_title": "আর একবার!",
   "drawing_retry_subtitle": "আবার শুরু করবো?",
   "drawing_retry_button": "আবার শুরু",

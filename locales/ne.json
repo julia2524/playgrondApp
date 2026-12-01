@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "पहिलो चरणबाट फेरि रेखा पछ्याएर कोरौँ!",
+  "game_tracing_shape_reset_desc": "सुरुदेखि फेरि आकार कोरौँ!",
+  "game_tracing_object_reset_desc": "पहिलो चरणबाट फेरि वस्तु कोर्न सुरु गरौँ!",
+
   "drawing_retry_title": "फेरि एक पटक!",
   "drawing_retry_subtitle": "फेरि सुरु गरौँ?",
   "drawing_retry_button": "फेरि सुरु गर्नुहोस्",

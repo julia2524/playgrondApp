@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "Sundan natin muli ang mga linya mula level 1!",
+  "game_tracing_shape_reset_desc": "Iguhit nating muli ang mga hugis mula sa simula!",
+  "game_tracing_object_reset_desc": "Simulan nating muli ang pagguhit ng mga bagay mula level 1!",
+
   "drawing_retry_title": "Isa Pang Beses!",
   "drawing_retry_subtitle": "Magsimula tayo ulit?",
   "drawing_retry_button": "Magsimula Muli",

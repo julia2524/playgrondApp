@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "முதல் நிலையிலிருந்து மீண்டும் கோட்டைத் தொடர்ந்து வரைவோமா?",
+  "game_tracing_shape_reset_desc": "மீண்டும் ஆரம்பத்திலிருந்து வடிவங்களை வரைவோமா?",
+  "game_tracing_object_reset_desc": "முதல் நிலையிலிருந்து மீண்டும் பொருட்களை வரையத் தொடங்குவோம்!",
+
   "drawing_retry_title": "மீண்டும் ஒரு முறை!",
   "drawing_retry_subtitle": "மீண்டும் தொடங்கலாமா?",
   "drawing_retry_button": "மீண்டும் தொடங்கு",

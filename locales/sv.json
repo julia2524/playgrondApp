@@ -1,4 +1,8 @@
 {
+  "game_tracing_line_reset_desc": "Nu följer vi linjerna igen från nivå 1!",
+  "game_tracing_shape_reset_desc": "Nu ritar vi formerna igen från början!",
+  "game_tracing_object_reset_desc": "Nu börjar vi rita saker igen från nivå 1!",
+
   "drawing_retry_title": "En gång till!",
   "drawing_retry_subtitle": "Ska vi börja om?",
   "drawing_retry_button": "Börja om",
