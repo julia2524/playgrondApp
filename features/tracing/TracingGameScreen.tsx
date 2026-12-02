@@ -34,7 +34,6 @@ import {
   MissionText,
 } from "../classification/styles/classificationStyles";
 
-import Mascot from "../../design-system/ui/Mascot";
 import { ASSETS } from "../../assets/assets";
 import { Ionicons } from "@expo/vector-icons";
 import { playSound } from "../../utils/sound";
