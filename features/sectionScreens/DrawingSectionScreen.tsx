@@ -1,31 +1,56 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { Animated, Alert, Pressable, StatusBar, View } from "react-native";
+
+import {
+  Animated,
+  Alert,
+  I18nManager,
+  Pressable,
+  StatusBar,
+  View,
+} from "react-native";
+
 import { useFocusEffect, useNavigation } from "@react-navigation/native";
+
 import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
+
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+
 import styled from "styled-components/native";
+
 import Svg, { Circle, Ellipse, Path, Rect } from "react-native-svg";
 
 import type { RootStackParamList } from "../../navigation/types";
+
 import { AppText } from "../../utils/AppText";
+
 import { BASIC_COLORS } from "../../design-system/tokens/colors";
+
 import { useLanguage } from "../../context/LanguageContext";
+
 import i18n from "../../i18n";
+
 import { triggerHaptic } from "../../utils/haptic";
 
 import AppHeader from "../../components/common/AppHeader";
+
 import SettingButton from "../../components/common/SettingButton";
+
 import BannerAd from "../../services/BannerAd";
 
 import GradientBackground from "../../design-system/backgrounds/GradientBackground";
+
 import DecorativeBackground from "../../design-system/backgrounds/DecorativeBackground";
+
 import type { LayoutChangeEvent } from "react-native";
+
 import PopEffect from "../../components/common/PopEffect";
 
 import { TRACING_LINES } from "../tracing/paths/lineCatalog";
 
 import { preloadTracingGameProgress } from "../tracing/storage/tracingProgressStorage";
+
 import { SHAPE_STAGES } from "../tracing/data/shapeStages";
+
 import { OBJECT_STAGES } from "../tracing/data/objectStages";
 
 // ==========================================
@@ -61,7 +86,6 @@ type DrawingItem = {
 };
 
 const BANNER_AD_HEIGHT = 60;
-// PopEffect(360ms)가 거의 끝난 뒤 이동
 const NAVIGATE_DELAY = 300;
 
 // ==========================================
@@ -131,14 +155,20 @@ export default function DrawingSectionScreen() {
 
   const navTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
+  // PaintPlayground의 실제 너비
+  const playgroundWidthRef = useRef(0);
+
   useEffect(() => {
     return () => {
-      if (navTimerRef.current) clearTimeout(navTimerRef.current);
+      if (navTimerRef.current) {
+        clearTimeout(navTimerRef.current);
+      }
     };
   }, []);
 
   const [selected, setSelected] = useState<DrawingType | null>(null);
 
+  // PaintBlob의 실제 화면상 중심 좌표
   const [centers, setCenters] = useState<
     Partial<Record<DrawingType, { x: number; y: number }>>
   >({});
@@ -183,7 +213,6 @@ export default function DrawingSectionScreen() {
       headerOpacity.setValue(1);
       titleOpacity.setValue(1);
 
-      // 세 가지 그리기 게임의 진행 상황 미리 불러오기
       void Promise.all([
         preloadTracingGameProgress(TRACING_LINES.length, "line"),
         preloadTracingGameProgress(SHAPE_STAGES.length, "shape"),
@@ -193,27 +222,49 @@ export default function DrawingSectionScreen() {
       return undefined;
     }, [animations, opacities, headerOpacity, titleOpacity]),
   );
+
+  // ==========================================
+  // Select Paint Blob
+  // ==========================================
+
   const handleSelect = (type: DrawingType) => {
     if (selected || burst) return;
 
     const center = centers[type];
+
     if (!center) return;
 
     const item = DRAWING_ITEMS.find((entry) => entry.type === type);
+
     if (!item) return;
 
     setSelected(type);
+
     triggerHaptic("light");
+
+    /**
+     * PopEffect 내부는 absolute left: x 를 사용한다.
+     *
+     * RTL에서는 left/right가 자동으로 반전되므로
+     * 실제 화면상 중심 좌표를 그대로 전달하면
+     * 반대쪽 위치에 나타날 수 있다.
+     *
+     * 따라서 RTL에서는 전체 너비에서 중심 X를 빼서
+     * PopEffect가 반전된 PaintBlob 위치에 나타나도록 한다.
+     */
+    const popX = I18nManager.isRTL
+      ? playgroundWidthRef.current - center.x
+      : center.x;
 
     setBurst({
       type,
-      x: center.x,
+      x: popX,
       y: center.y,
       color: item.color,
     });
 
     const otherTypes = (["line", "shape", "object"] as DrawingType[]).filter(
-      (item) => item !== type,
+      (otherType) => otherType !== type,
     );
 
     // 선택한 물감 방울: 눌림 → 팽창하며 동시에 투명해짐
@@ -223,12 +274,14 @@ export default function DrawingSectionScreen() {
         duration: 45,
         useNativeDriver: true,
       }),
+
       Animated.parallel([
         Animated.timing(animations[type], {
           toValue: 1.15,
           duration: 65,
           useNativeDriver: true,
         }),
+
         Animated.timing(opacities[type], {
           toValue: 0,
           duration: 65,
@@ -246,25 +299,19 @@ export default function DrawingSectionScreen() {
           useNativeDriver: true,
         }),
       ),
+
       Animated.timing(headerOpacity, {
         toValue: 0,
         duration: 150,
         useNativeDriver: true,
       }),
+
       Animated.timing(titleOpacity, {
         toValue: 0,
         duration: 150,
         useNativeDriver: true,
       }),
     ]).start();
-
-    // if (type === "line" || type === "shape") {
-    //   navTimerRef.current = setTimeout(() => {
-    //     navigation.navigate("TracingStageMapScreen", {
-    //       gameType: type,
-    //     });
-    //   }, NAVIGATE_DELAY);
-    // }
 
     if (type === "line" || type === "shape" || type === "object") {
       navTimerRef.current = setTimeout(() => {
@@ -288,6 +335,10 @@ export default function DrawingSectionScreen() {
     triggerHaptic("light");
     navigation.navigate("SettingScreen" as never);
   };
+
+  // ==========================================
+  // Render
+  // ==========================================
 
   return (
     <ScreenContainer>
@@ -321,16 +372,17 @@ export default function DrawingSectionScreen() {
       {/* Title */}
       <Animated.View style={{ opacity: titleOpacity }}>
         <TitleArea>
-          {/* <EyebrowText>MY LITTLE ART STUDIO</EyebrowText> */}
-
           <MainTitle>{i18n.t("drawing_section_headline")}</MainTitle>
-
           <GuideText>{i18n.t("drawing_section_guide")}</GuideText>
         </TitleArea>
       </Animated.View>
 
       {/* Paint Playground */}
-      <PaintPlayground>
+      <PaintPlayground
+        onLayout={(event) => {
+          playgroundWidthRef.current = event.nativeEvent.layout.width;
+        }}
+      >
         {DRAWING_ITEMS.map((item) => (
           <PaintBlob
             key={item.type}
@@ -345,7 +397,11 @@ export default function DrawingSectionScreen() {
               setCenters((prev) => ({
                 ...prev,
                 [item.type]: {
+                  // PaintBlob의 가로 중심
                   x: x + width / 2,
+
+                  // 물감 원 자체의 세로 중심
+                  // 라벨 높이는 중심 계산에서 제외
                   y: y + item.size / 2,
                 },
               }));
@@ -395,6 +451,8 @@ export default function DrawingSectionScreen() {
             />
           </Svg>
         </CenterSparkle>
+
+        {/* Pop Effect */}
         {burst && (
           <PopEffect
             x={burst.x}
@@ -404,18 +462,6 @@ export default function DrawingSectionScreen() {
             onComplete={() => {
               setBurst(null);
             }}
-            // onComplete={() => {
-            //   const type = burst.type;
-            //   setBurst(null);
-
-            //   // 선 그리기와 모양 그리기는 스테이지 맵으로 이동
-            //   if (type === "line" || type === "shape") {
-            //     return;
-            //   }
-
-            //   // 사물 그리기는 아직 준비 중
-            //   Alert.alert("재미있는 사물그리기", "준비 중이에요!");
-            // }}
           />
         )}
       </PaintPlayground>
@@ -569,6 +615,7 @@ function BlobHighlight() {
         fill="rgba(255,255,255,0.40)"
         transform="rotate(-28 48 31)"
       />
+
       <Ellipse
         cx="40"
         cy="48"
@@ -577,6 +624,7 @@ function BlobHighlight() {
         fill="rgba(255,255,255,0.28)"
         transform="rotate(-28 40 48)"
       />
+
       <Path
         d="M47 133 Q80 148 111 130"
         stroke="rgba(255,255,255,0.25)"
@@ -622,9 +670,7 @@ function ShapeDrawingIcon() {
   return (
     <Svg width="76" height="76" viewBox="0 0 76 76">
       <Circle cx="19" cy="45" r="12" fill="#FFF2C8" />
-
       <Path d="M49 14 L66 45 L32 45 Z" fill="#F9E3E9" />
-
       <Rect x="42" y="51" width="23" height="17" rx="5" fill="#E4F4E9" />
     </Svg>
   );
