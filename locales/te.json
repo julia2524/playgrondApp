@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "దశ {{stage}}",
+
   "game_tracing_line_reset_desc": "మొదటి స్థాయి నుంచి మళ్లీ గీతలను అనుసరిద్దామా?",
   "game_tracing_shape_reset_desc": "మొదటి నుంచి మళ్లీ ఆకారాలను గీయదామా?",
   "game_tracing_object_reset_desc": "స్థాయి 1 నుంచి మళ్లీ వస్తువులను గీయడం ప్రారంభిద్దాం!",

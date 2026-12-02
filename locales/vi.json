@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "MÀN {{stage}}",
+
   "game_tracing_line_reset_desc": "Hãy vẽ theo đường nét lại từ cấp độ 1 nhé!",
   "game_tracing_shape_reset_desc": "Hãy vẽ lại các hình dạng từ đầu nhé!",
   "game_tracing_object_reset_desc": "Hãy bắt đầu vẽ đồ vật lại từ cấp độ 1 nhé!",

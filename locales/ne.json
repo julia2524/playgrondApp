@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "चरण {{stage}}",
+
   "game_tracing_line_reset_desc": "पहिलो चरणबाट फेरि रेखा पछ्याएर कोरौँ!",
   "game_tracing_shape_reset_desc": "सुरुदेखि फेरि आकार कोरौँ!",
   "game_tracing_object_reset_desc": "पहिलो चरणबाट फेरि वस्तु कोर्न सुरु गरौँ!",

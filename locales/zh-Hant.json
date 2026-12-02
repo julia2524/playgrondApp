@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "第{{stage}}關",
+
   "game_tracing_line_reset_desc": "從第一關開始重新沿線畫畫吧！",
   "game_tracing_shape_reset_desc": "從頭開始重新畫圖形吧！",
   "game_tracing_object_reset_desc": "從第1關重新開始畫物品吧！",

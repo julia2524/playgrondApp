@@ -196,7 +196,7 @@ export function useTracingGame(
     const isLast = idx >= totalStages - 1;
 
     const meta = getStageMetaRef.current?.(idx) ?? {
-      stageNo: String(idx + 1).padStart(2, "0"),
+      stageNo: String(idx + 1),
       title: `스테이지 ${idx + 1}`,
       mission: "",
     };

@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "ΕΠΙΠΕΔΟ {{stage}}",
+
   "game_tracing_line_reset_desc": "Να ξανακολουθήσουμε τις γραμμές από την αρχή;",
   "game_tracing_shape_reset_desc": "Να ξαναζωγραφίσουμε τα σχήματα από την αρχή;",
   "game_tracing_object_reset_desc": "Ας ξεκινήσουμε πάλι να ζωγραφίζουμε αντικείμενα από το επίπεδο 1!",

@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "LEVEL {{stage}}",
+
   "game_tracing_line_reset_desc": "Make we trace lines again from level 1!",
   "game_tracing_shape_reset_desc": "Make we draw shapes again from beginning!",
   "game_tracing_object_reset_desc": "Make we start drawing objects again from level 1!",

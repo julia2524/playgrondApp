@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "STUFE {{stage}}",
+
   "game_tracing_line_reset_desc": "Lass uns die Linien noch einmal von Anfang an nachfahren!",
   "game_tracing_shape_reset_desc": "Lass uns die Formen noch einmal von Anfang an zeichnen!",
   "game_tracing_object_reset_desc": "Lass uns das Zeichnen von Gegenständen wieder bei Level 1 starten!",

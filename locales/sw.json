@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "HATUA {{stage}}",
+
   "game_tracing_line_reset_desc": "Tufuate mistari tena kutoka ngazi ya kwanza!",
   "game_tracing_shape_reset_desc": "Tuchore maumbo tena kutoka mwanzo!",
   "game_tracing_object_reset_desc": "Tuanzishe kuchora vitu tena kutoka ngazi ya 1!",

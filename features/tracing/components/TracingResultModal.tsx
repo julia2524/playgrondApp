@@ -20,6 +20,8 @@ import CloudLevelBadge from "../../../components/common/CloudLevelBadge";
 import { RootStackParamList } from "../../../navigation/types";
 import { triggerHaptic } from "../../../utils/haptic";
 import { ASSETS } from "../../../assets/assets";
+import i18n from "../../../i18n";
+import { useLanguage } from "../../../context/LanguageContext";
 
 interface TracingResultModalProps {
   visible: boolean;
@@ -39,6 +41,7 @@ export function TracingResultModal({
   onClose,
 }: TracingResultModalProps) {
   const navigation = useNavigation<NavigationProp>();
+  useLanguage();
 
   if (!visible || !result) return null;
 
@@ -84,7 +87,12 @@ export function TracingResultModal({
           {/* 구름 스테이지 배지 */}
           <CloudBadgeWrapper>
             <CloudLevelBadge size={300} />
-            <LevelText>STAGE {result.stageNo}</LevelText>
+            <LevelText>
+              {i18n.t("game_maze_stage_label", {
+                stage: result.stageNo,
+                defaultValue: "STAGE {{stage}}",
+              })}
+            </LevelText>
           </CloudBadgeWrapper>
 
           <ModalInner>
@@ -103,9 +111,6 @@ export function TracingResultModal({
               ))}
             </StarRow>
 
-            {/* 성공 메시지 */}
-            {/* <SuccessTitle>참 잘했어요!</SuccessTitle> */}
-
             {/* 마스코트 */}
             <MascotWrapper>
               <Mascot
@@ -113,33 +118,6 @@ export function TracingResultModal({
                 source={ASSETS.successMascot as ImageSourcePropType}
               />
             </MascotWrapper>
-
-            {/* 다시 하기 / 다음 스테이지 */}
-            {/* <SuccessButtons>
-              <SuccessButton
-                variant="secondary"
-                onPress={handleRestart}
-                activeOpacity={0.85}
-              >
-                <Ionicons
-                  name="refresh"
-                  size={30}
-                  color={BASIC_COLORS.CARD_BG}
-                />
-              </SuccessButton>
-
-              <SuccessButton
-                variant="primary"
-                onPress={handleNext}
-                activeOpacity={0.85}
-              >
-                <Ionicons
-                  name={isLastStage ? "trophy" : "arrow-forward"}
-                  size={30}
-                  color={BASIC_COLORS.CARD_BG}
-                />
-              </SuccessButton>
-            </SuccessButtons> */}
 
             {/* 다시 하기 / 다음 스테이지 */}
             <SuccessButtons>
@@ -188,11 +166,6 @@ export function TracingResultModal({
                 <Ionicons name="home" size={22} color={BASIC_COLORS.CARD_BG} />
               </HomeButton>
             )}
-
-            {/* 홈 버튼 */}
-            {/* <HomeButton onPress={handleHome} activeOpacity={0.85}>
-              <Ionicons name="home" size={22} color={BASIC_COLORS.CARD_BG} />
-            </HomeButton> */}
           </ModalInner>
         </ModalContent>
       </Overlay>

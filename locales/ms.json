@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "TAHAP {{stage}}",
+
   "game_tracing_line_reset_desc": "Mari ikut garisan semula dari tahap pertama!",
   "game_tracing_shape_reset_desc": "Mari lukis bentuk semula dari awal!",
   "game_tracing_object_reset_desc": "Mari mula melukis objek semula dari tahap 1!",

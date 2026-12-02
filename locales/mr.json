@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "टप्पा {{stage}}",
+
   "game_tracing_line_reset_desc": "पहिल्या टप्प्यापासून पुन्हा रेषा काढूया!",
   "game_tracing_shape_reset_desc": "सुरुवातीपासून पुन्हा आकार काढूया!",
   "game_tracing_object_reset_desc": "पहिल्या टप्प्यापासून पुन्हा वस्तू काढूया!",

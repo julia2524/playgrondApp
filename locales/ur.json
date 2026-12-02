@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "مرحلہ {{stage}}",
+
   "game_tracing_line_reset_desc": "آؤ پہلی سطح سے دوبارہ لکیروں کے ساتھ چلیں!",
   "game_tracing_shape_reset_desc": "آؤ شروع سے دوبارہ شکلیں بنائیں!",
   "game_tracing_object_reset_desc": "آؤ سطح 1 سے دوبارہ چیزیں بنانا شروع کریں!",

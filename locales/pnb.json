@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "مرحلہ {{stage}}",
+
   "game_tracing_line_reset_desc": "پہلے مرحلے توں دوبارہ لکیراں دے نال نال چلئیے!",
   "game_tracing_shape_reset_desc": "شروع توں دوبارہ شکلاں بنائیے!",
   "game_tracing_object_reset_desc": "پہلے مرحلے توں دوبارہ چیزاں بنانا شروع کریے!",

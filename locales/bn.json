@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "ধাপ {{stage}}",
+
   "game_tracing_line_reset_desc": "চলো প্রথম ধাপ থেকে আবার রেখা আঁকি!",
   "game_tracing_shape_reset_desc": "চলো শুরু থেকে আবার আকার আঁকি!",
   "game_tracing_object_reset_desc": "চলো ১ম ধাপ থেকে আবার জিনিস আঁকা শুরু করি!",

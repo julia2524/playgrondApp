@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "STAGE {{stage}}",
+
   "game_tracing_line_reset_desc": "첫 단계부터 다시 선을 따라 그려볼까요?",
   "game_tracing_shape_reset_desc": "처음부터 다시 도형을 그려볼까요?",
   "game_tracing_object_reset_desc": "1단계부터 사물 그리기를 다시 시작해요!",

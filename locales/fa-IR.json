@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "مرحله {{stage}}",
+
   "game_tracing_line_reset_desc": "بیایید دوباره از مرحله اول خط‌ها را دنبال کنیم!",
   "game_tracing_shape_reset_desc": "بیایید دوباره از اول شکل‌ها را بکشیم!",
   "game_tracing_object_reset_desc": "بیایید دوباره از مرحله ۱ نقاشی اشیا را شروع کنیم!",

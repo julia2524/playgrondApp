@@ -163,7 +163,7 @@ export default function TracingGameScreen({ onBack }: TracingGameScreenProps) {
         const shape = SHAPE_STAGES[index] ?? SHAPE_STAGES[0];
 
         return {
-          stageNo: shape.no,
+          stageNo: String(Number(shape.no)),
           title: shape.title,
           mission: shape.mission,
         };
@@ -173,7 +173,7 @@ export default function TracingGameScreen({ onBack }: TracingGameScreenProps) {
         const object = OBJECT_STAGES[index] ?? OBJECT_STAGES[0];
 
         return {
-          stageNo: object.no,
+          stageNo: String(Number(object.no)),
           title: object.title,
           mission: object.mission,
         };
@@ -182,7 +182,7 @@ export default function TracingGameScreen({ onBack }: TracingGameScreenProps) {
       const line = TRACING_LINES[index] ?? TRACING_LINES[0];
 
       return {
-        stageNo: line.no,
+        stageNo: String(Number(line.no)),
         title: line.title,
         mission: line.mission,
       };

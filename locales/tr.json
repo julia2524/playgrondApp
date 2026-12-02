@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "SEVİYE {{stage}}",
+
   "game_tracing_line_reset_desc": "Haydi çizgileri baştan tekrar takip edelim!",
   "game_tracing_shape_reset_desc": "Haydi şekilleri baştan tekrar çizelim!",
   "game_tracing_object_reset_desc": "Haydi nesneleri yeniden 1. seviyeden çizmeye başlayalım!",

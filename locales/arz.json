@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "المرحلة {{stage}}",
+
   "game_tracing_line_reset_desc": "يلا نرسم الخطوط من الأول تاني؟",
   "game_tracing_shape_reset_desc": "يلا نرسم الأشكال من الأول تاني؟",
   "game_tracing_object_reset_desc": "يلا نبدأ رسم الأشياء من المرحلة الأولى تاني!",

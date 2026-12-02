@@ -1,4 +1,6 @@
 {
+  "game_maze_stage_label": "ANTAS {{stage}}",
+
   "game_tracing_line_reset_desc": "Sundan natin muli ang mga linya mula level 1!",
   "game_tracing_shape_reset_desc": "Iguhit nating muli ang mga hugis mula sa simula!",
   "game_tracing_object_reset_desc": "Simulan nating muli ang pagguhit ng mga bagay mula level 1!",
