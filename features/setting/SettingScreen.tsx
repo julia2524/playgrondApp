@@ -519,7 +519,7 @@ import { syncHapticGlobalState, triggerHaptic } from "../../utils/haptic";
 import {
   getHapticEnabled,
   setHapticEnabled,
-} from "../sticker/utils/hapticSettingsStorage";
+} from "../../utils/hapticSettingsStorage";
 
 type NavigationProp = NativeStackNavigationProp<
   RootStackParamList,

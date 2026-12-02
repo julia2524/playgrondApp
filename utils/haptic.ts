@@ -1,6 +1,6 @@
 import * as Haptics from "expo-haptics";
 import { Platform } from "react-native";
-import { getHapticEnabled } from "../features/sticker/utils/hapticSettingsStorage";
+import { getHapticEnabled } from "./hapticSettingsStorage";
 
 // 캐시 변수 (매번 비동기로 AsyncStorage를 읽지 않기 위함)
 let isHapticGloballyEnabled = true;
