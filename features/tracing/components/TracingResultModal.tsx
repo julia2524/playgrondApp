@@ -1,5 +1,10 @@
 import React from "react";
-import { ImageSourcePropType, Modal, TouchableOpacity } from "react-native";
+import {
+  I18nManager,
+  ImageSourcePropType,
+  Modal,
+  TouchableOpacity,
+} from "react-native";
 import styled from "styled-components/native";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { useNavigation } from "@react-navigation/native";
@@ -157,7 +162,7 @@ export function TracingResultModal({
                   activeOpacity={0.85}
                 >
                   <Ionicons
-                    name="arrow-forward"
+                    name={I18nManager.isRTL ? "arrow-back" : "arrow-forward"}
                     size={30}
                     color={BASIC_COLORS.CARD_BG}
                   />
