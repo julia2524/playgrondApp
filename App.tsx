@@ -66,11 +66,6 @@ export default function App() {
       try {
         await loadSavedLanguage();
 
-        const locales = getLocales();
-        const saved = await AsyncStorage.getItem("user_language");
-        console.log("[i18n debug] locales:", locales);
-        console.log("[i18n debug] saved:", saved, "current:", i18n.locale);
-
         setIsLangLoaded(true);
 
         await SplashScreen.hideAsync();
