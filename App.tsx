@@ -1,39 +1,22 @@
 import React, { useEffect, useState } from "react";
-
 import { StyleSheet, View } from "react-native";
-
 import { StatusBar } from "expo-status-bar";
-
 import { NavigationContainer } from "@react-navigation/native";
-
 import { useFonts } from "expo-font";
-
 import * as SplashScreen from "expo-splash-screen";
-
 import { ThemeProvider } from "styled-components/native";
-
 import mobileAds, { MaxAdContentRating } from "react-native-google-mobile-ads";
-
 import { theme } from "./design-system/theme/theme";
-
 import AppNavigator from "./navigation/AppNavigator";
-
 import CustomSplash from "./components/CustomSplash";
-
 import { BackgroundMusicProvider } from "./features/audio/BackgroundMusicContext";
-
 import i18n, { loadSavedLanguage } from "./i18n";
-
 import { LanguageProvider } from "./context/LanguageContext";
-
 import { useAppPlayTimer } from "./utils/useAppPlayTimer";
-
 import RestModal from "./components/common/RestModal";
 import { useInAppUpdates } from "./hooks/useInAppUpdates";
 import UpdateModal from "./components/common/UpdateModal";
 import { preloadSounds } from "./utils/sound";
-import { getLocales } from "expo-localization";
-import AsyncStorage from "@react-native-async-storage/async-storage";
 
 // 네이티브 스플래시 유지
 SplashScreen.preventAutoHideAsync();
@@ -46,7 +29,6 @@ export default function App() {
   });
 
   const [showCustomSplash, setShowCustomSplash] = useState<boolean>(true);
-
   const [isLangLoaded, setIsLangLoaded] = useState<boolean>(false);
 
   const {

@@ -4,10 +4,16 @@ import {
   RewardedAdEventType,
   TestIds,
 } from "react-native-google-mobile-ads";
+import { ADMOB_REWARDED_UNIT_ID } from "../config/admob";
 
+// const adUnitId = __DEV__
+//   ? TestIds.REWARDED
+//   : (process.env.EXPO_PUBLIC_ADMOB_REWARDED_UNIT_ID ?? TestIds.REWARDED);
+
+// 실제 빌드에서는 플랫폼에 맞는 광고 ID 사용
 const adUnitId = __DEV__
   ? TestIds.REWARDED
-  : (process.env.EXPO_PUBLIC_ADMOB_REWARDED_UNIT_ID ?? TestIds.REWARDED);
+  : ADMOB_REWARDED_UNIT_ID || TestIds.REWARDED;
 
 export type RewardedAdResult =
   | { success: true }

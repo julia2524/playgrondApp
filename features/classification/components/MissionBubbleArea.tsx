@@ -135,12 +135,12 @@ export default function MissionBubbleArea({
       }
 
       // 📌 [디버그 로그] Pool 기반 자동 매핑 결과 확인
-      console.log("🔍 [Shape Debug Pool Auto-Lookup]", {
-        rawItemKey,
-        mappedShapeId: baseShapeKey,
-        resolvedShapeName: shapeName,
-        locale: currentLanguage,
-      });
+      // console.log("🔍 [Shape Debug Pool Auto-Lookup]", {
+      //   rawItemKey,
+      //   mappedShapeId: baseShapeKey,
+      //   resolvedShapeName: shapeName,
+      //   locale: currentLanguage,
+      // });
 
       // 💡 6. 최종 메시지 구성
       if (!shapeName) {
